@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<link rel="icon" href="/tools/randomstudentfav.ico">
+<style>
+	body {background-color:#8E2536; color:#F5E317;}
+		.studentName {position: fixed; top: 35%; left: 50%; transform: translate(-50%, -50%); font-family: sans-serif; font-size: 5em; text-align: center;} 
+</style>
+<html>
+	<title id="titleText">Loading…</title>
+	<body align="center" onload="changeName()">
+		<p id="pageText" class="studentName">Loading…</p>
+	</body>
+</html>
+<script>
+	document.addEventListener("keypress", function(event) {if (event.keyCode == 32) {location.reload()}})
+	var students = ["Dwight Tharp", "Tommy Lomax", "Kellen Campbell", "Harvey Cunningham", "Lance Alexander", "Mike Coley", "Quavondo Phan", "Sara Bolt", "Rhondella", "Carrasquillo", "Amy Youmans", "Cassie Dillon", "Caroline Broome", "Mahir Kahleel"];
+	var studentName = students[Math.floor(Math.random() * students.length)];
+	function changeName()
+	{	document.getElementById("titleText").innerHTML = studentName;
+		document.getElementById("pageText").innerHTML = studentName;}
+</script>
